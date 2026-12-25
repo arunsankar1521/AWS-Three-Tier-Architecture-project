@@ -4,11 +4,10 @@ import pymysql
 app = Flask(__name__)
  
 DB_CONFIG = {
-    'host':   'RDS-ENDPOINT',   # Replace after Step 8
-    'user':   'admin',
-    'password': 'YourPassword123!',
-    'db':     'feedbackdb',
-    'cursorclass': pymysql.cursors.DictCursor
+    "host": "slt-feedback-db.ct244ewgwg5x.ap-south-1.rds.amazonaws.com",
+    "user": "admin",
+    "password": "$3Gppen90925",
+    "database": "feedbackdb"
 }
  
 @app.route('/')
